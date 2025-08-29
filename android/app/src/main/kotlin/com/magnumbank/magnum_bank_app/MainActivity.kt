@@ -1,0 +1,5 @@
+package com.magnumbank.magnum_bank_app
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()

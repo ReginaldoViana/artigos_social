@@ -1,0 +1,154 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Exploring Nature's Beauty",
+      "content": "Discovered an amazing hidden waterfall today. The sound of rushing water and the fresh air made it a perfect spot for meditation.",
+      "imageUrl": "https://picsum.photos/seed/post1/800/600",
+      "author": "Sarah Parker",
+      "date": "2025-08-29",
+      "likes": 234,
+      "comments": 45
+    },
+    {
+      "id": 2,
+      "title": "Urban Architecture",
+      "content": "Modern cities are evolving rapidly. The blend of historical and contemporary architecture creates a unique urban landscape.",
+      "imageUrl": "https://picsum.photos/seed/post2/800/600",
+      "author": "Michael Chen",
+      "date": "2025-08-28",
+      "likes": 189,
+      "comments": 32
+    },
+    {
+      "id": 3,
+      "title": "Culinary Adventures",
+      "content": "Tried a fusion of traditional and modern cuisine today. The mix of flavors was absolutely incredible!",
+      "imageUrl": "https://picsum.photos/seed/post3/800/600",
+      "author": "Emma Rodriguez",
+      "date": "2025-08-27",
+      "likes": 567,
+      "comments": 89
+    },
+    {
+      "id": 4,
+      "title": "Tech Innovation",
+      "content": "AI is transforming how we interact with technology. The future is here and it's more exciting than ever.",
+      "imageUrl": "https://picsum.photos/seed/post4/800/600",
+      "author": "Alex Kumar",
+      "date": "2025-08-26",
+      "likes": 890,
+      "comments": 156
+    },
+    {
+      "id": 5,
+      "title": "Fitness Journey",
+      "content": "Month 3 of my fitness transformation. Small changes lead to big results. Stay consistent!",
+      "imageUrl": "https://picsum.photos/seed/post5/800/600",
+      "author": "Jessica Williams",
+      "date": "2025-08-25",
+      "likes": 445,
+      "comments": 67
+    },
+    {
+      "id": 6,
+      "title": "Art in Motion",
+      "content": "Street art brings life to urban spaces. Every mural tells a unique story of the community.",
+      "imageUrl": "https://picsum.photos/seed/post6/800/600",
+      "author": "David Martinez",
+      "date": "2025-08-24",
+      "likes": 323,
+      "comments": 41
+    },
+    {
+      "id": 7,
+      "title": "Sustainable Living",
+      "content": "Small changes in our daily habits can make a big impact on the environment. Start with reusable items!",
+      "imageUrl": "https://picsum.photos/seed/post7/800/600",
+      "author": "Lisa Green",
+      "date": "2025-08-23",
+      "likes": 678,
+      "comments": 94
+    },
+    {
+      "id": 8,
+      "title": "Music Festival Highlights",
+      "content": "An incredible weekend of live music, great company, and unforgettable memories.",
+      "imageUrl": "https://picsum.photos/seed/post8/800/600",
+      "author": "Tom Wilson",
+      "date": "2025-08-22",
+      "likes": 892,
+      "comments": 134
+    },
+    {
+      "id": 9,
+      "title": "Travel Diaries",
+      "content": "Exploring hidden gems in ancient cities. Every street corner has a story to tell.",
+      "imageUrl": "https://picsum.photos/seed/post9/800/600",
+      "author": "Anna Smith",
+      "date": "2025-08-21",
+      "likes": 567,
+      "comments": 78
+    },
+    {
+      "id": 10,
+      "title": "Coffee Culture",
+      "content": "The art of coffee making is a beautiful blend of science and creativity. Perfect morning ritual!",
+      "imageUrl": "https://picsum.photos/seed/post10/800/600",
+      "author": "Carlos Santos",
+      "date": "2025-08-20",
+      "likes": 445,
+      "comments": 56
+    },
+    {
+      "id": 11,
+      "title": "Pet Adventures",
+      "content": "A day in the park with my furry friend. The simple joys of life are the best!",
+      "imageUrl": "https://picsum.photos/seed/post11/800/600",
+      "author": "Emily Brown",
+      "date": "2025-08-19",
+      "likes": 789,
+      "comments": 123
+    },
+    {
+      "id": 12,
+      "title": "Garden Growth",
+      "content": "From seeds to blooms - watching your garden grow is one of life's greatest pleasures.",
+      "imageUrl": "https://picsum.photos/seed/post12/800/600",
+      "author": "Robert Taylor",
+      "date": "2025-08-18",
+      "likes": 234,
+      "comments": 45
+    },
+    {
+      "id": 13,
+      "title": "Book Review",
+      "content": "Lost in the pages of a great novel. Books have the power to transport us to different worlds.",
+      "imageUrl": "https://picsum.photos/seed/post13/800/600",
+      "author": "Maria Garcia",
+      "date": "2025-08-17",
+      "likes": 567,
+      "comments": 89
+    },
+    {
+      "id": 14,
+      "title": "Sunset Photography",
+      "content": "Nature's daily masterpiece - no two sunsets are ever the same.",
+      "imageUrl": "https://picsum.photos/seed/post14/800/600",
+      "author": "James Lee",
+      "date": "2025-08-16",
+      "likes": 678,
+      "comments": 98
+    },
+    {
+      "id": 15,
+      "title": "DIY Home Projects",
+      "content": "Transformed an old piece of furniture into something beautiful. Creativity knows no bounds!",
+      "imageUrl": "https://picsum.photos/seed/post15/800/600",
+      "author": "Sophie Anderson",
+      "date": "2025-08-15",
+      "likes": 445,
+      "comments": 67
+    }
+  ]
+}
